@@ -11,27 +11,3 @@ basic.forever(function () {
     	
     }
 })
-basic.forever(function () {
-    huskylens.request()
-    if (huskylens.isAppear(0, HUSKYLENSResultType_t.HUSKYLENSResultArrow)) {
-    	
-    } else {
-    	
-    }
-})
-basic.forever(function () {
-    huskylens.request()
-    if (huskylens.isAppear(0, HUSKYLENSResultType_t.HUSKYLENSResultArrow)) {
-    	
-    } else {
-    	
-    }
-})
-basic.forever(function () {
-    huskylens.request()
-    if (huskylens.isAppear(0, HUSKYLENSResultType_t.HUSKYLENSResultArrow)) {
-    	
-    } else {
-    	
-    }
-})
